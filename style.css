@@ -1,0 +1,50 @@
+*{
+     margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    /* border: 1px solid black; */
+    font-family: sans-serif;
+}
+.form{
+    background-color: black;
+    height: 200px;
+    width: 400px;
+    border-radius: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+    margin-top: 18%;
+}
+.para{
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+.mail{
+    margin-top: 10px;
+    border: none;
+    border-bottom: 2px solid white;
+    width: 200px;
+    border: none;
+    background: none;
+    outline: none;
+    padding-bottom: 10px;
+    color: white;
+
+}
+.sign{
+     background-color:rgb(65, 225, 102);
+    border:none;
+    padding:5px 10px;
+    color:white;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-left: 90px;
+    width: 200px;
+}
+.dont{
+    margin-top: 15px;
+    text-align: center;
+}
